@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html dir="ltr" lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Stencil taskQueue:'immediate' reentrancy repro</title>
+    <script type="module" src="/build/repro.esm.js"></script>
+    <script nomodule src="/build/repro.js"></script>
+  </head>
+  <body>
+    <h1>taskQueue: 'immediate' render reentrancy</h1>
+    <p>
+      Open DevTools console. With <code>taskQueue: 'immediate'</code> (see
+      <code>stencil.config.ts</code>) a single update makes <code>render()</code>
+      re-enter itself unbounded — the counter below reaches 501 (capped) and a
+      <code>console.error</code> is logged. Change <code>taskQueue</code> to
+      <code>'async'</code>, rebuild, and the counter is 2.
+    </p>
+    <repro-cmp></repro-cmp>
+  </body>
+</html>

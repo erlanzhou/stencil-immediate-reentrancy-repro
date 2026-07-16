@@ -1,0 +1,8 @@
+node_modules/
+www/
+dist/
+loader/
+.stencil/
+*.log
+package-lock.json
+src/components.d.ts

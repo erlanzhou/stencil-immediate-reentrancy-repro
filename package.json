@@ -1,0 +1,13 @@
+{
+  "name": "stencil-immediate-reentrancy-repro",
+  "version": "1.0.0",
+  "description": "Reproduction: taskQueue:'immediate' disables the render reentrancy guard, causing unbounded synchronous re-render",
+  "scripts": {
+    "start": "stencil build --dev --watch --serve",
+    "build": "stencil build"
+  },
+  "dependencies": {
+    "@stencil/core": "4.27.0"
+  },
+  "license": "MIT"
+}
